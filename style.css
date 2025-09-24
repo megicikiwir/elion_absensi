@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: #FFD700;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #333;
+    padding: 10px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    display: none;
+}
+
+.hamburger {
+    cursor: pointer;
+    font-size: 25px;
+}
+
+.header {
+    text-align: center;
+    padding: 50px 0;
+}
+
+@media (min-width: 768px) {
+    .menu {
+        display: flex;
+        flex-direction: row;
+    }
+    .hamburger {
+        display: none;
+    }
+}
+
